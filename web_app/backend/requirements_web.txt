@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+celery[redis]
+redis
+python-multipart
+requests
+opencv-python-headless
+tensorflow
+pillow
+transformers
+torch
+torchvision
+timm
+scikit-learn
+tqdm
+--extra-index-url https://download.pytorch.org/whl/cpu
